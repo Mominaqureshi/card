@@ -1,0 +1,143 @@
+.header {
+  background-color: rgb(20, 137, 233);
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  background-color: white;
+  width: 60%;
+  max-width: 700px;
+  height: 300px;
+
+  position: relative;
+  padding: 20px;
+}
+.logo {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+}
+.h3 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 22px;
+}
+@media (max-width: 768px) {
+  .card {
+    width: 85%;          /* thori kam width */
+    min-height: 350px;   /* height ko control */
+    padding: 15px;
+  }
+
+  .logo img {
+    width: 45px;
+    height: 50px;
+  }
+
+  .h3 {
+    font-size: 16px;
+    margin-top: 20px;
+  }
+}
+.h4{text-align: center;margin-top:-10px ;}
+.card {
+  background-color:white;
+  width: 60%;
+  max-width: 700px;
+  min-height: 300px;
+
+  position: relative;
+  padding: 20px;
+}
+.h3 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 22px;
+}
+.card-content {
+  margin-top: 40px;
+  text-align: center;     /* text center */
+}
+
+.card-content h5 {
+  margin: 10px 0;
+  font-weight: normal;
+}
+@media (max-width: 768px) {
+  .card {
+    width: 85%;
+    min-height: 350px;
+    padding: 15px;
+  }
+
+  .h3 {
+    font-size: 16px;
+  }
+
+  .card-content {
+    margin-top: 25px;
+  }
+
+  .card-content h5 {
+    font-size: 14px;
+  }
+}
+.card-content {
+  margin-top: 40px;
+  text-align: left;        /* center hata diya */
+  padding-left: 60px;     /* yahan se left space */
+}
+
+.card-content h5 {
+  margin: 10px 0;
+  font-weight: normal;
+}
+.card-content h5 {
+  margin: 10px 0;
+  font-weight: normal;
+  font-size: 20px;   /* text size increase */
+}
+@media (max-width: 768px) {
+  .card-content h5 {
+    font-size: 16px;   /* mobile par thoda chhota */
+  }
+}
+.card-content {
+  display: flex;          /* left info + photo side by side */
+  justify-content: space-between;
+  padding: 20px 60px;     /* left/right padding */
+  height: calc(100% - 120px); /* heading + logo ke liye height adjust */
+}
+
+.left-info {
+  flex: 2;
+}
+
+.left-info h5 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.photo-sign {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.photo {
+  width: 120px;
+  height: 140px;
+  border: 2px solid #000;
+  margin-bottom: 20px;
+}
+
+.signature {
+  margin-top: auto;
+  font-size: 14px;
+}
+
